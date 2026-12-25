@@ -1,6 +1,18 @@
 // Nova's Web Apps Database
 const APPS_DATA = [
   {
+    id: "GrammarGame",
+    title: "Grammar Explorer 🏝️ | CEFR A1 Kids English Grammar",
+    category: "english",
+    icon: "🏝️",
+    description: "Interactive CEFR A1 English grammar adventure for 7-year-old ESL learners! Features 4 progressive stages, 16 units (a/an/the, plurals, pronouns, am/is/are, this/that, prepositions, possessives, object pronouns, have/has, can/can't, -ing, -s, imperatives, some/any, simple past), visual teaching pages, 160 tailored exercises, English TTS, and Traditional Chinese coaching.",
+    url: "https://nova0816.github.io/GrammarGame/",
+    repoUrl: "https://github.com/nova0816/GrammarGame",
+    tags: ["ESL", "CEFR A1", "Grammar", "4 Stages", "16 Units", "Speech API", "iPad / Kids"],
+    accent: "linear-gradient(135deg, #3b82f6, #22c55e)",
+    glow: "rgba(59, 130, 246, 0.35)"
+  },
+  {
     id: "MultiplicationTable",
     title: "9x9 Multiplication Adventure 🌟 | Kids Math Games",
     category: "kids",
