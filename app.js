@@ -77,10 +77,10 @@ const APPS_DATA = [
     title: "言の葉 Kotoba 🇯🇵 | Interactive Japanese Learning App",
     category: "language",
     icon: "🌸",
-    description: "Conversational Japanese learning web app featuring 11 real-life scenario units & 66 sentences: Dates & Times foundation, hotel, transit delay, dining, tax-free shopping, lost & found, plus Nagoya family travel edition (Legoland, Science Museum, Suzuka Circuit, Express Trains, Hitsumabushi dining). Dual-character neural voices (Keita ✕ Nanami), furigana ruby annotations, 3D flashcards, and speech scoring.",
+    description: "Conversational Japanese learning web app featuring 15 real-life scenario units & 90 dialogues (186 clickable sub-sentences): Dates & Times, hotel, transit, dining, shopping, lost & found, plus Nagoya & Aomori family travel (Legoland, Science Museum, Suzuka Circuit, FDA flight, Hoshino Oirase snowshoe/onsen, Furukawa Market Nokkedon). Dual volume-balanced neural voices (Keita ✕ Nanami), per-sentence normal/slow playback, furigana ruby, 3D flashcards & speech scoring.",
     url: "https://nova0816.github.io/LearnJapanese/",
     repoUrl: "https://github.com/nova0816/LearnJapanese",
-    tags: ["PWA", "Japanese", "11 Units", "Nagoya Family Trip", "Dates & Times", "Dual Voices", "Furigana Ruby", "Flashcards", "Speech API"],
+    tags: ["PWA", "Japanese", "15 Units", "Nagoya & Aomori", "Hoshino Oirase", "Per-Sentence Audio", "Dual Voices", "Furigana Ruby", "Flashcards"],
     accent: "linear-gradient(135deg, #8b5cf6, #ec4899)",
     glow: "rgba(139, 92, 246, 0.35)"
   },
