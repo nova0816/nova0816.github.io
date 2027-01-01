@@ -5,10 +5,10 @@ const APPS_DATA = [
     title: "Grammar Explorer 🏝️ | CEFR A1 Kids English Grammar",
     category: "english",
     icon: "🏝️",
-    description: "Interactive CEFR A1 English grammar adventure for 7-year-old ESL learners! Features 5 bite-sized stages, 18 units (a/an/the, plurals, pronouns, am/is/are, this/that, prepositions, possessives, object pronouns, have/has, can/can't, -ing, -s, imperatives, some/any, and 3 Simple Past units), visual teaching pages, 180 tailored exercises, English TTS, and Traditional Chinese coaching.",
+    description: "Interactive CEFR A1 English grammar adventure for 7-year-old ESL learners! Features 7 bite-sized stages, 24 units (articles, plurals, pronouns, am/is/are, this/that, prepositions of place & time, possessives, object pronouns, have/has, can/can't, -ing, -s, imperatives, some/any, 3 Simple Past units, Yes/No & Wh- questions, connectors, comparatives/superlatives, like -ing & want to), visual teaching pages, 240 tailored exercises, English TTS, and Traditional Chinese coaching.",
     url: "https://nova0816.github.io/GrammarGame/",
     repoUrl: "https://github.com/nova0816/GrammarGame",
-    tags: ["ESL", "CEFR A1", "Grammar", "5 Stages", "18 Units", "Speech API", "iPad / Kids"],
+    tags: ["ESL", "CEFR A1", "Grammar", "7 Stages", "24 Units", "Speech API", "iPad / Kids"],
     accent: "linear-gradient(135deg, #3b82f6, #22c55e)",
     glow: "rgba(59, 130, 246, 0.35)"
   },
